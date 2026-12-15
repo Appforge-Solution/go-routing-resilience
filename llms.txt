@@ -1,0 +1,21 @@
+# go-routing-resilience
+
+> Standard-library Go 1.25+ module for self-hosted Valhalla and OSRM. Check errors and RouteResult.IsRoadRoute() before road-based billing.
+
+Repository: https://github.com/Appforge-Solution/go-routing-resilience
+
+Install the integration skill with `npx skills add Appforge-Solution/go-routing-resilience`.
+
+## Start here
+
+- [README](README.md) — setup, failover policy and examples
+- [Contracts](routing.go) — WGS84 points, meters, seconds, reachability and provenance
+- [Valhalla](valhalla.go) and [OSRM](osrm.go) — route and matrix adapters
+- [Haversine](haversine.go) — estimates and route length
+- [RouterChain](chain.go) — deadlines, independent waiters, TTL LRU and observer events
+- [ShadowRouter](shadow.go) — bounded comparisons with signed deltas
+- [ETACalibrator](calibrator.go) — weekly local-time median snapshots
+- [Polyline](polyline.go) — precision 5 and 6
+- [Integration skill](skills/go-routing-resilience/SKILL.md) and [security policy](SECURITY.md)
+
+Maintained by [AppForge Solution Kft.](https://appforge.hu).
