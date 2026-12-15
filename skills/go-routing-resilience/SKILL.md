@@ -6,7 +6,7 @@ description: Integrate or review Go routing with self-hosted Valhalla and OSRM, 
 # Integrate go-routing-resilience
 
 Import `github.com/Appforge-Solution/go-routing-resilience` as `routing`. Use the
-[quickstart](../../README.md) for constructors. Keep the module standard-library only.
+[quickstart](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/README.md) for constructors. Keep the module standard-library only.
 
 ## Preserve routing semantics
 
