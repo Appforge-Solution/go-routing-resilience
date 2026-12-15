@@ -24,8 +24,12 @@ type RouteRequest struct {
 type Provenance uint8
 
 const (
+	// ProvenancePrimary marks a road route from the first engine in a RouterChain.
 	ProvenancePrimary Provenance = iota + 1
+	// ProvenanceSecondary marks a road route from a later engine after the primary failed.
 	ProvenanceSecondary
+	// ProvenanceHaversineFallback marks a straight-line estimate produced because no
+	// engine answered. It is not a road route: never use it to price a fare or assign a vehicle.
 	ProvenanceHaversineFallback
 )
 

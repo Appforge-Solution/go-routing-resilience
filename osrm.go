@@ -18,8 +18,12 @@ type OSRM struct {
 	defaultProfile string
 }
 
+// String implements fmt.Stringer with a fixed, redacted value so that %v and
+// %s never print the base URL or HTTP client, which may embed credentials.
 func (OSRM) String() string { return "OSRM" }
 
+// GoString implements fmt.GoStringer with a fixed, redacted value so that %#v
+// never prints the base URL or HTTP client, which may embed credentials.
 func (OSRM) GoString() string { return "OSRM" }
 
 // NewOSRM accepts an HTTP(S) base URL and a profile name.

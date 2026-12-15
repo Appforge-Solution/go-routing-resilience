@@ -14,8 +14,12 @@ type Valhalla struct {
 	costing string
 }
 
+// String implements fmt.Stringer with a fixed, redacted value so that %v and
+// %s never print the base URL or HTTP client, which may embed credentials.
 func (Valhalla) String() string { return "Valhalla" }
 
+// GoString implements fmt.GoStringer with a fixed, redacted value so that %#v
+// never prints the base URL or HTTP client, which may embed credentials.
 func (Valhalla) GoString() string { return "Valhalla" }
 
 // NewValhalla accepts an HTTP(S) base URL, optionally including a path prefix.

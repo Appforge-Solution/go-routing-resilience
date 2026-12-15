@@ -8,14 +8,14 @@ Install the integration skill with `npx skills add Appforge-Solution/go-routing-
 
 ## Start here
 
-- [README](README.md) — setup, failover policy and examples
-- [Contracts](routing.go) — WGS84 points, meters, seconds, reachability and provenance
-- [Valhalla](valhalla.go) and [OSRM](osrm.go) — route and matrix adapters
-- [Haversine](haversine.go) — estimates and route length
-- [RouterChain](chain.go) — deadlines, independent waiters, TTL LRU and observer events
-- [ShadowRouter](shadow.go) — bounded comparisons with signed deltas
-- [ETACalibrator](calibrator.go) — weekly local-time median snapshots
-- [Polyline](polyline.go) — precision 5 and 6
-- [Integration skill](skills/go-routing-resilience/SKILL.md) and [security policy](SECURITY.md)
+- [README](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/README.md) — setup, failover policy and examples
+- [Contracts](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/routing.go) — WGS84 points, meters, seconds, reachability and provenance
+- [Valhalla](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/valhalla.go) and [OSRM](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/osrm.go) — route and matrix adapters
+- [Haversine](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/haversine.go) — estimates and route length
+- [RouterChain](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/chain.go) — deadlines, independent waiters, TTL LRU and observer events
+- [ShadowRouter](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/shadow.go) — bounded comparisons with signed deltas
+- [ETACalibrator](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/calibrator.go) — weekly local-time median snapshots
+- [Polyline](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/polyline.go) — precision 5 and 6
+- [Integration skill](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/skills/go-routing-resilience/SKILL.md) and [security policy](https://github.com/Appforge-Solution/go-routing-resilience/blob/main/SECURITY.md)
 
 Maintained by [AppForge Solution Kft.](https://appforge.hu).

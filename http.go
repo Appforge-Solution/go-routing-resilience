@@ -22,8 +22,12 @@ type HTTPConfig struct {
 	Transport        http.RoundTripper `json:"-"`
 }
 
-// Avoid printing transport internals, which may contain credentials.
-func (HTTPConfig) String() string   { return "HTTPConfig" }
+// String implements fmt.Stringer with a fixed, redacted value so that %v and
+// %s never print transport internals, which may contain credentials.
+func (HTTPConfig) String() string { return "HTTPConfig" }
+
+// GoString implements fmt.GoStringer with a fixed, redacted value so that %#v
+// never prints transport internals, which may contain credentials.
 func (HTTPConfig) GoString() string { return "HTTPConfig" }
 
 type engineHTTP struct {

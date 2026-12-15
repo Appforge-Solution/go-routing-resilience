@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Appforge-Solution/go-routing-resilience/actions/workflows/ci.yml/badge.svg)](https://github.com/Appforge-Solution/go-routing-resilience/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/Appforge-Solution/go-routing-resilience.svg)](https://pkg.go.dev/github.com/Appforge-Solution/go-routing-resilience)
-[![Go 1.24+](https://img.shields.io/badge/Go-1.24%2B-00ADD8)](go.mod)
+[![Go 1.25+](https://img.shields.io/badge/Go-1.25%2B-00ADD8)](go.mod)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A route across a river can look short until the nearest bridge is several kilometers away.
@@ -243,6 +243,16 @@ transport. Use `errors.Is` with `ErrNoRoute` (including Valhalla 170/171/442 and
 NoRoute/NoSegment/NoTable), `ErrEngineRejected` (other upstream HTTP 4xx rejections,
 which `RouterChain` fails over past), `ErrTransient` (transport, HTTP 408, 429 or 5xx),
 `ErrInvalidResponse` or `ErrResponseTooLarge`. Caller cancellation and deadlines remain inspectable.
+
+## Companion packages
+
+Other open-source mobility packages from AppForge:
+
+- [go-geo-dispatch](https://github.com/Appforge-Solution/go-geo-dispatch): Go dispatch engine with expanding-radius offer waves, per-unit leases and holding zones.
+- [go-fare-engine](https://github.com/Appforge-Solution/go-fare-engine): Go fare engine for taximeters, airport transfers, meter review and VAT-inclusive settlement.
+- [route-progress-ts](https://github.com/Appforge-Solution/route-progress-ts): TypeScript live route progress: traveled/remaining split, GPS-noise-proof rerouting and heading smoothing.
+
+Need this built into a production system? See AppForge's [logistics and mobility software development](https://appforge.hu/en/software-development-logistics/).
 
 ## Development
 
